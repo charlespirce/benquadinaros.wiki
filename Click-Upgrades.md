@@ -6,4 +6,6 @@ Wan Sandage: Provides a +25% multiplier to every click
 
 Ebe E. Endocott: Provides +5 to every click on Ben Quadinaros
 
+Dud Bolt: Provides +15 to every click on Ben Quadinaros and a +5% multiplier to every click
+
 We plan on adding more Click Upgrades in the future, so check back to see what they do!
