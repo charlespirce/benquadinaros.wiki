@@ -12,4 +12,6 @@ Sebulba: Provides +100 Clicks per second
 
 Aldar Beedo: Provides +500 Clicks per second and a +10% multiplier to your clicks per second
 
+Teemto Pagalies: Provides +1000 Clicks per second and a +20% multiplier to your clicks per second
+
 We plan on adding more Generators in the future, so check back to see what they do!
