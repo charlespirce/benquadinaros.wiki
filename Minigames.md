@@ -4,6 +4,6 @@ Ben Pong: Fight Evil Ben in a first to three Pong match! If you lose, Evil Ben w
 
 Ben Brick breaker: To be released
 
-Ben Quadinaros Podracing: To be released
+Ben Quadinaros Podracing: Race as Ben Quadinaros and avoid obstacles along the way. Along the way, unlock new racers and podracers to customize your experience!
 
 Check back for updates on future minigames.
