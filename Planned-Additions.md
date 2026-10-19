@@ -4,8 +4,6 @@ Here are some planned additions to Ben Quadinaros Clicker:
 
 -More maps for Ben Quadinaros Podracing
 
--Ben Quadinaros Brick Breaker
-
 -Fode and Beed Announcements (Ascensions)
 
 -Word numbers (ex: trillions) after numbers
