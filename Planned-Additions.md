@@ -6,6 +6,8 @@ Here are some planned additions to Ben Quadinaros Clicker:
 
 -Ben Quadinaros Podracing Mobile Support
 
+-More Music for all areas of the game/sound effects
+
 -Fode and Beed Announcements (Ascensions)
 
 -Word numbers (ex: trillions) after numbers
