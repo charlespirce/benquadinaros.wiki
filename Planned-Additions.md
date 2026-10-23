@@ -11,3 +11,9 @@ Here are some planned additions to Ben Quadinaros Clicker:
 -Fode and Beed Announcements (Ascensions)
 
 -Word numbers (ex: trillions) after numbers
+
+-Host website without github
+
+-make own email service?
+
+-account?
