@@ -12,8 +12,6 @@ Here are some planned additions to Ben Quadinaros Clicker:
 
 -Word numbers (ex: trillions) after numbers
 
--Host website without github
-
--make own email service?
+-Host website without github (kind of done)
 
 -account?
