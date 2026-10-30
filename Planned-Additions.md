@@ -12,6 +12,8 @@ Here are some planned additions to Ben Quadinaros Clicker:
 
 -Word numbers (ex: trillions) after numbers
 
+-Super Ben Bros
+
 -Host website without github (kind of done)
 
 -account?
